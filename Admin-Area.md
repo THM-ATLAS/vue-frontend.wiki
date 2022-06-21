@@ -20,9 +20,9 @@ Additionally, users can be assigned or unassigned global roles which will [grant
 ## Exercise Management
 Located at `/admin/exercises/`
 
-The exercise management page is used to create new, and view, edit and delete existing [exercises](https://github.com/THM-ATLAS/spring-backend/wiki/Klassen#exercise). This page displays all exercises, regardless of the module they are apart of. 
+The exercise management page is used to create new, and view, edit and delete existing [exercises](/THM-ATLAS/spring-backend/wiki/Klassen#exercise). This page displays all exercises, regardless of the module they are apart of. 
 
 ## Module Management
 Located at `/admin/modules/`
 
-**Not to be confused with the module management panel of an individual module.** This page is used to edit basic metadata (Name, Description) of [modules](THM-ATLAS/spring-backend/wiki/Klassen#atlasmodule), as well as delete them or create new ones.
+**Not to be confused with the module management panel of an individual module.** This page is used to edit basic metadata (Name, Description) of [modules](/THM-ATLAS/spring-backend/wiki/Klassen#atlasmodule), as well as delete them or create new ones.

@@ -13,7 +13,16 @@ The landing page instructs the administrator to select a section (user, modules,
 ## User Management
 Located at `/admin/users/`
 
-The user management page is used to delete, create and edit existing [users](THM-ATLAS/spring-backend/wiki/Klassen#atlasuser). These edits will override whatever is initially fetched by [LDAP](/THM-ATLAS/spring-backend/wiki/Security#ldapauthenticationmanager). 
+The user management page is used to create new, and edit and delete existing [users](THM-ATLAS/spring-backend/wiki/Klassen#atlasuser). These edits will override whatever is initially fetched by [LDAP](/THM-ATLAS/spring-backend/wiki/Security#ldapauthenticationmanager). 
 
 Additionally, users can be assigned or unassigned global roles which will [grant or revoke permissions](/THM-ATLAS/spring-backend/wiki/Berechtigungen). **Note that these roles differ from the (local) module roles given using the module manager.**
 
+## Exercise Management
+Located at `/admin/exercises/`
+
+The exercise management page is used to create new, and view, edit and delete existing [exercises](https://github.com/THM-ATLAS/spring-backend/wiki/Klassen#exercise). This page displays all exercises, regardless of the module they are apart of. 
+
+## Module Management
+Located at `/admin/modules/`
+
+**Not to be confused with the module management panel of an individual module.** This page is used to edit basic metadata (Name, Description) of [modules](THM-ATLAS/spring-backend/wiki/Klassen#atlasmodule), as well as delete them or create new ones.

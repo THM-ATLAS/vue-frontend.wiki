@@ -13,6 +13,7 @@ The landing page instructs the administrator to select a section (user, modules,
 ## User Management
 Located at `/admin/users/`
 
-The user management page is used to delete, create and edit existing users. These edits will override whatever is initially fetched by [LDAP](/THM-ATLAS/spring-backend/wiki/Security#ldapauthenticationmanager). 
+The user management page is used to delete, create and edit existing [users](THM-ATLAS/spring-backend/wiki/Klassen#atlasuser). These edits will override whatever is initially fetched by [LDAP](/THM-ATLAS/spring-backend/wiki/Security#ldapauthenticationmanager). 
 
-Additionally, users can be assigned global roles which will [grant or revoke permissions](/THM-ATLAS/spring-backend/wiki/Berechtigungen) based on the 
+Additionally, users can be assigned global roles which will [grant or revoke permissions](/THM-ATLAS/spring-backend/wiki/Berechtigungen).
+

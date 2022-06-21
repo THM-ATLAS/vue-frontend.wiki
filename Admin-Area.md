@@ -1,8 +1,18 @@
 # Purpose
 
-The admin area is used by website administrators to manage users, modules and exercises[^1].
+The admin area is used by website administrators to manage users, modules and exercises.
+**Note that teachers are *not* a subset of website administrators.** They should not use the admin area and rather use the module management page for module management.
 
+# Sections
 
-***
+## Landing Page
+Located at `/admin/`
 
-[^1]: Teachers are *not* a subset of website administrators. They should not  
+The landing page instructs the administrator to select a section (user, modules, exercises) to manage. 
+ 
+## User Management
+Located at `/admin/users/`
+
+The user management page is used to delete, create and edit existing users. These edits will override whatever is initially fetched by [LDAP](/THM-ATLAS/spring-backend/wiki/Security#ldapauthenticationmanager). 
+
+Additionally, users can be assigned global roles which will [grant or revoke permissions](/THM-ATLAS/spring-backend/wiki/Berechtigungen) based on the 

@@ -3,10 +3,12 @@
 ATLAS groups exercises based on their module. Modules, also known as courses, have a name, a description, teachers, tutors and students. Additionally, it can have tags which in turn can be assigned to its existing exercises.
 
 # Module list
+Located at `/modules/`
 
 The module list is intended to be the entry point for users. It features name, icon and description of each module. Users can filter(TODO) and browse the modules, and click to visit a chosen module.
 
 # Module page
+Located at `/{moduleID}/` with `moduleID` being the ID assigned to one specific module.
 
 The module page should be the day-to-day page users visit to select their exercises or get more information about a module. It displays basic information about the module as well as information about teachers, tutors, and in the future, exercise packages.
 

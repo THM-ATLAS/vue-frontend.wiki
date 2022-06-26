@@ -45,7 +45,7 @@ It provides a table for an overview over all the submissions and their status. T
 - status (evaluated or pending)
 - a button to view the submission and add, view or manage it's evaluation
 
-## Evaluate submissions
+## Evaluate a submission
 
 Located at `/{moduleID}/eval/{exerciseID}/{submissionID}` with submissionID being the ID associated with the submission to evaluate
 

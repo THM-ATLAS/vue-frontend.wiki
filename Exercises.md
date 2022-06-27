@@ -4,7 +4,7 @@ One of the core features of ATLAS is it's exercises. An Exercise has a title, fo
 
 # Exercises
 
-Located at `/{moduleID}/e/{exerciseID}` with `exerciseID` being the ID assigned to one specific exercise.
+Located at `/{moduleID}/e/{exerciseID}` with `moduleID` being the ID assigned to one specific module and `exerciseID` being the ID assigned to one specific exercise.
 
 This is the page for users to look at an exercise. In addition, the buttons to visit all the pages related to submissions can be found here: `My solution` and `View submissions`.
 

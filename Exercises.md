@@ -28,7 +28,7 @@ In addition, the page provides a button for the user to navigate to the page, wh
 
 ## Edit and delete a submission
 
-Located at `/{moduleID}/s/{exerciseID}/edit/{submissionID}` with submissionID being the ID associated with the submission to be edited or deleted
+Located at `/{moduleID}/s/{exerciseID}/edit/{submissionID}` with `submissionID` being the ID associated with the submission to be edited or deleted
 
 Here, the user can edit the content of their submission or delete it.
 

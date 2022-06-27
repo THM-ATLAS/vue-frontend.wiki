@@ -47,6 +47,6 @@ It provides a table for an overview over all the submissions and their status. T
 
 ## Evaluate a submission
 
-Located at `/{moduleID}/eval/{exerciseID}/{submissionID}` with submissionID being the ID associated with the submission to evaluate
+Located at `/{moduleID}/eval/{exerciseID}/{submissionID}` with `submissionID` being the ID associated with the submission to evaluate
 
 This page provides a table with useful information regarding the submission, the solution itself, as well as a score slider and a text field for an optional comment. The user can either add an evaluation, edit the current one or delete it.

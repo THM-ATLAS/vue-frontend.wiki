@@ -8,6 +8,18 @@ Located at `/{moduleID}/e/{exerciseID}` with `moduleID` being the ID assigned to
 
 This is the page for users to look at an exercise. In addition, the buttons to visit all the pages related to submissions can be found here: `My solution` and `View submissions`.
 
+## Edit or delete an Exercise
+
+Located at `/{moduleID}/e/{exerciseID}/edit`
+
+Here, teachers can edit the title, description and tags of an exercise, as well as delete the exercise. The user can choose from a list of tags or create new ones.
+To edit the content of the exercise itself, the page provides a markdown editor with live preview. It currently features:
+- formatting text
+- image upload
+- tables, lists and diagrams
+- mathematics and code
+
+
 # Submissions
 
 Users can submit solutions to exercises, which will either be evaluated automatically or manually by a lecturer, depending on the type of exercise. ATLAS currently provides the type text-field; multiple choice and code will follow soon. 

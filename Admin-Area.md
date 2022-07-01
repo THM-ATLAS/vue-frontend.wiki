@@ -20,7 +20,7 @@ Additionally, users can be assigned or unassigned global roles which will [grant
 ## Exercise Management
 Located at `/admin/exercises/`
 
-The exercise management page is used to create new, and view, edit and delete existing [exercises](/THM-ATLAS/spring-backend/wiki/Klassen#exercise). This page displays all exercises, regardless of the module they are apart of. 
+The exercise management page is used to create new, and view, edit and delete existing [exercises](/THM-ATLAS/spring-backend/wiki/Klassen#exercise). This page displays all exercises, regardless of the module they are a part of. 
 
 ## Module Management
 Located at `/admin/modules/`

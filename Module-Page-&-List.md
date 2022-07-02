@@ -21,4 +21,4 @@ The management page is used by teachers to edit the module roles of enrolled use
 
 # API
 
-These components make use of the API's [module](https://github.com/THM-ATLAS/spring-backend/wiki/Klassen#atlasmodule), [exercise](https://github.com/THM-ATLAS/spring-backend/wiki/Klassen#exercise) and [module user](https://github.com/THM-ATLAS/spring-backend/wiki/Klassen#moduleuser) (not to be confused with the global [user](https://github.com/THM-ATLAS/spring-backend/wiki/Klassen#atlasuser) class) classes and requests. 
+These components make use of the API's [module](/THM-ATLAS/spring-backend/wiki/Classes#atlasmodule), [exercise](/THM-ATLAS/spring-backend/wiki/Classes#exercise) and [module user](/THM-ATLAS/spring-backend/wiki/Classes#moduleuser) (not to be confused with the global [user](/THM-ATLAS/spring-backend/wiki/Classes#atlasuser) class) classes and requests. 

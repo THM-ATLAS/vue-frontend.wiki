@@ -12,12 +12,12 @@ This is the page for users to look at an exercise. In addition, the buttons to v
 
 Located at `/{moduleID}/e/{exerciseID}/edit`
 
-Here, [teachers](https://github.com/THM-ATLAS/spring-backend/wiki/Rollen#teacher-id--2) can edit the title, description and tags of an exercise, as well as delete the exercise. The user can choose from a list of tags or create new ones.
+Here, [teachers](/THM-ATLAS/spring-backend/wiki/Roles#teacher-id--2) can edit the title, description and tags of an exercise, as well as delete the exercise. The user can choose from a list of tags or create new ones.
 To edit the content of the exercise itself, the page provides a Markdown editor with live preview. It currently features:
 - formatting text
 - image upload
 - tables, lists and diagrams
-- formulars and code
+- formulas and code
 
 
 # Submissions
@@ -59,4 +59,4 @@ It provides an overview table of all the submissions and their status. The table
 
 Located at `/{moduleID}/eval/{exerciseID}/{submissionID}` with `submissionID` being the ID associated with the submission to evaluate
 
-This page provides a table with useful information regarding the submission, the solution itself, as well as a score slider and a text field for an optional comment. Lecturers can either add an evaluation, edit the current one or delete it.
+This page provides a table with useful information regarding the submission, the solution itself, as well as a score slider and a text field for an optional comment. Lecturers can either add an evaluation, edit the current one, or delete it.

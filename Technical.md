@@ -24,7 +24,16 @@ Refer to the Backend [README](THM-ATLAS/spring-backend/blob/development/README.m
 
 The core concept of this project is the separation of *Views* and *Components* (to learn more about components or other vue features, refer to their [Guide](https://vuejs.org/guide/essentials/component-basics.html). Views (stored in `/src/views/`) generally contain the base layout of a page, as well as navigation features like the navbar and footer. Navigation is also realised by components. The content of the page, often shown as a white box within a slightly darker background on the website, is comprised of at least one component. All components are stored in the `/src/components/` folder or its subfolders.
 
-## Themes
+## Features
 
-## I18n
+### Vuetify
 
+### Axios
+
+The project utilizes [Axios](/axios/axios) to communicate with the backend api. There are services defined in `/src/services/` for all api calls the backend offers which can be used within components and - not encouraged but possible - views.
+
+### Themes
+
+### I18n
+
+### Routing

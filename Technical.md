@@ -37,3 +37,9 @@ The project utilizes [Axios](/axios/axios) to communicate with the backend api. 
 ### I18n
 
 ### Routing
+
+# Github features
+
+## Actions
+
+## Issues and pull requests

@@ -1,3 +1,11 @@
+# Login
+
+Located at `/login/`
+
+ATLAS requires authentication via LDAP. Users can either log in with their THM account or request a guest account. However, guest accounts do not have full access to all features of ATLAS.
+
+Detailed information about user roles and permissions can be found [here](/THM-ATLAS/spring-backend/wiki/Permissions).
+
 # Profile Page
 
 Located at `/u/{userID}/` with `userID` being the ID of the logged in user

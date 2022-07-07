@@ -14,6 +14,13 @@ To start the Frontend, you will need [Node.js](https://nodejs.org/en/) to use th
 
 During development, npm offers the command `npm run serve`, which will host a live updating version of the Frontend at `localhost:3000`, provided this port is free and the config has not been modified. The host path will also be displayed in the console.
 
+During development you may need to use a browser without CORS to allow communication between Backend and Frontend. On Linux, you can start Google Chrome without CORS like this:
+```bash
+google-chrome --disable-web-security --user-data-dir=/chromeTemp
+```
+
+Note that for development of the THM version of ATLAS, you will need to be in the THM Network. Eduroam Wi-Fi will not suffice due to firewalls, so you either need Ethernet access or connect to the VPN.
+
 ## Use for production
 
 Refer to the Backend [README](THM-ATLAS/spring-backend/blob/development/README.md) for setup using the ATLAS Backend. To manually build the Frontend, use `npm run build`. Building the frontend either way will generate static HTML, CSS and JS files for hosting.

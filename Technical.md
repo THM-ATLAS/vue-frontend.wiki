@@ -68,3 +68,5 @@ Note that the Backend has its own routing which will process all `/api/` calls a
 Currently, this repo has two Workflows, a [Docker](/THM-ATLAS/vue-frontend/actions/workflows/docker-publish.yml) action which builds and publishes a container (the containers are no longer used, but this action is used to see if building the project fails). The second action is a [CodeQL](/THM-ATLAS/vue-frontend/actions/workflows/codeql.yml) analysis.
 
 ## Issues and pull requests
+
+This repo provides some basic templates for issue creation. To ensure a continuously stable development branch, pull requests require at least one review before they can be merged. 

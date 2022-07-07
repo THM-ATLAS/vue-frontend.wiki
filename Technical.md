@@ -22,24 +22,42 @@ Refer to the Backend [README](THM-ATLAS/spring-backend/blob/development/README.m
 
 ## Files and folders
 
-The core concept of this project is the separation of *Views* and *Components* (to learn more about components or other vue features, refer to their [Guide](https://vuejs.org/guide/essentials/component-basics.html). Views (stored in `/src/views/`) generally contain the base layout of a page, as well as navigation features like the navbar and footer. Navigation is also realised by components. The content of the page, often shown as a white box within a slightly darker background on the website, is comprised of at least one component. All components are stored in the `/src/components/` folder or its subfolders.
+The core concept of this project is the separation of *Views* and *Components* (to learn more about components or other vue features, refer to their [Guide](https://vuejs.org/guide/essentials/component-basics.html). Views (stored in `/src/views/`, sometimes called *pages*) generally contain the base layout of a page, as well as navigation features like the navbar and footer. Navigation is also realised by components. The content of the page, often shown as a white box within a slightly darker background on the website, is comprised of at least one component. All components are stored in the `/src/components/` folder or its subfolders.
 
 ## Features
 
 ### Vuetify
 
+The ATLAS Frontend uses the [Vuetify](https://vuetifyjs.com/) 3 Framework, which is currently in Beta. Generally speaking, html tags starting with `<v-...>` are likely provided by Vuetify.
+
 ### Axios
 
-The project utilizes [Axios](/axios/axios) to communicate with the backend api. There are services defined in `/src/services/` for all api calls the backend offers which can be used within components and - not encouraged but possible - views.
+The project utilizes [Axios](/axios/axios) to communicate with the backend api. There are services defined in `/src/services/` for all api calls the backend offers which can be used within components and - not encouraged but possible - views. Calls to a service usually return a Promise containing an `AxiosResponse`, which upon success will contain the response from the Backend in their `.data` field.
+
+Some HTTP codes, namely *401* (Unauthorized), *403* (Forbidden), *404* (Not found) and *500* (Internal server error), will cause a temporary snackbar to display alerting the user of the error. All other errors should be handled by the calling components (optimally also these). The snackbar is created in `src/App.vue`.
 
 ### Themes
 
+ATLAS currently features two themes - light and dark -  with light theme being the default. The light theme uses the THM colors where appropriate, while the dark theme focuses on shades of grey. Themes are defined in `src/helpers/theme.ts`.
+
 ### I18n
 
+The ATLAS project provides default internationalization for the English and German languages. Files associated with i18n can be found in `src/i18n/`. 
+
+To add a new language, create the translation file (for example `/src/i18n/es.ts` for a Spanish translation), ensure all translation strings are present and translated, then add the translation to the entries in `src/main.ts`
+
 ### Routing
+
+Routing within ATLAS is handled by vue-router. Routes are defined in `/src/router/index.ts`, where links are linked with views.
+
+To add a new route, add the entry to the `routes` array. Note that subpages (separated by `/`) starting with a colon like `:name` are wildcards. Their content is provided to components in the `route.props.name` field.
+
+Note that the Backend has its own routing which will process all `/api/` calls and some exceptions. It will also block calls made by unauthorized users and redirect to `/login` or yield errors in case the user has insufficient permissions.
 
 # Github features
 
 ## Actions
+
+Currently, this repo has two Workflows, a [Docker](/THM-ATLAS/vue-frontend/actions/workflows/docker-publish.yml) action which builds and publishes a container (the containers are no longer used, but this action is used to see if building the project fails). The second action is a [CodeQL](/THM-ATLAS/vue-frontend/actions/workflows/codeql.yml) analysis.
 
 ## Issues and pull requests

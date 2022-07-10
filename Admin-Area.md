@@ -8,7 +8,7 @@ The admin area is used by website administrators to manage users, modules and ex
 ## Landing Page
 Located at `/admin/`
 
-The landing page instructs the administrator to select a section (user, modules, exercises) to manage. 
+The landing page instructs the administrator to select a section (user, modules, exercises, tags) to manage. 
  
 ## User Management
 Located at `/admin/users/`

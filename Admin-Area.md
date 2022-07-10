@@ -30,4 +30,4 @@ Located at `/admin/modules/`
 ## Tag Management
 Located at `/admin/tags/`
 
-This page is used to edit the Name of [tags](/THM-ATLAS/spring-backend/wiki/Classes#atlasmodule), as well as delete them or create new ones.
+This page is used to edit the Name of [tags](/THM-ATLAS/spring-backend/wiki/Classes#tag), as well as delete them or create new ones.

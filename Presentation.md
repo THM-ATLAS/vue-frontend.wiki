@@ -41,7 +41,7 @@ Show-and-tell:
 * Benachrichtigungen
 
 ## [Admin](/THM-ATLAS/vue-frontend/wiki/Admin-Area)
-(Maxim)
+(Maxim, ~4min)
 
 Show-and-tell:
 * User Management

@@ -141,8 +141,10 @@ Sebastian
 * automatisches Erstellen im [SubmissionService](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/SubmissionService.kt)
 
 ## Ratings
+Nina
 
 ## Tags
+Nina
 
 ## [Security](/THM-ATLAS/spring-backend/wiki/Security)
 Nina

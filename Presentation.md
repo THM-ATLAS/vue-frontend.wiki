@@ -1,4 +1,4 @@
-# Introduction
+# Einleitung
 
 * Das Problem
   * Coronasemester haben das Onlinestudium in den Vordergrund gebracht, es soll auch weiterhin existieren
@@ -25,16 +25,17 @@ Show-and-tell:
 ## [Module Page and Module List](/THM-ATLAS/vue-frontend/wiki/Module-Page-&-List)
 
 Show-and-tell:
-* Module list for browsing existing modules
-* Module page with exercises of a module
-* Module management with tags editing & user enrollment
+* Modulsuche
+* Modulseite (Aufgaben, Lehrpersonal & Tutor:innen, Dokumente)
+* Modulmanager (Einschreiben, Modulrechte, Assets, Tags)
 
 ## [Misc](/THM-ATLAS/vue-frontend/wiki/Miscellaneous)
 
 Show-and-tell:
-* Login & Register process
-* Profile page & settings
-* Help page
+* Anmelden und Registrieren
+* Profilseite, Einstellungen
+* Hilfeseite
+* Benachrichtigungen
 
 ## [Admin](/THM-ATLAS/vue-frontend/wiki/Admin-Area)
 (Maxim)
@@ -43,6 +44,7 @@ Show-and-tell:
 * User Management
 * Exercise Management
 * Module Management
+* Tag Management
 
 ## [Technical](/THM-ATLAS/vue-frontend/wiki/Technical)
 

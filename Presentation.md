@@ -78,6 +78,8 @@ Nina
 
 ## API Dokumentation
 Sebastian
+* http://atlas.mni.thm.de/api/docs
+* [Wiki](/THM-ATLAS/spring-backend/wiki/API-Documentation#expand-and-edit)
 
 ## Datenbank
 Fabi
@@ -121,12 +123,22 @@ Lucas
 
 ## Icons
 Sebastian
+* [Klasse](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/classes/AtlasIcon.kt)
+* [Controller](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/IconController.kt)
+* [Service](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/IconService.kt)
+* [Repository](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/repository/IconRepository.kt)
 
 ## Modules
 Lucas
 
 ## Notifications
 Sebastian
+* [Klasse](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/classes/Notification.kt)
+* [Controller](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/IconController.kt)
+* [Service](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/IconService.kt)
+* [Repository](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/repository/IconRepository.kt)
+* [exercises](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/ExerciseService.kt)
+* [submissions](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/SubmissionService.kt)
 
 ## Ratings
 

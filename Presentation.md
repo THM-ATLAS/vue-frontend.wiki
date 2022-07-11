@@ -1,15 +1,15 @@
 # Introduction
 
-* The Problem
-  * Online study / lectures with exercises
-  * Now: Students receive long static PDFs written in LaTeX or Word
-  * Teachers have to find solutions for submissions, either per mail, moodle, proprietary systems -> goal: unify this process and offer one platform for all
-* The Solution
-  * Welcoming platform to streamline receiving, working with and submitting exercises
-  * Ready for integrations with modules
-  * Able to display LaTeX equasions while providing a simple markdown interface
-  * Seamlessly integrate with THM accounts and support for temporary guest accounts
-  * Ability to provide public modules that can be accessed at any time to complete exercises without participating in the actual module
+* Das Problem
+  * Coronasemester haben das Onlinestudium in den Vordergrund gebracht, es soll auch weiterhin existieren
+  * Derzeit werden Aufgaben in langen LaTeX/Word-PDFs via Moodle vermittelt
+  * Abgaben werden uneinheitlich gelöst (Moodle, Mail, Abgabesysteme)
+* Die Lösung
+  * Einladende Lernplattform zum Sammeln, Bearbeiten, Abgeben von Aufgaben
+  * Vorlage für zukünftige Einbindung an Module
+  * Aufgaben mit Markdown geschrieben, LaTeX Rechnungen/Blöcke möglich
+  * Unterstützung für THM (LDAP)-Accounts, Gastaccounts
+  * Öffentliche Module (z.B. Brückenkurse) können jederzeit abgerufen werden
 
 # Frontend
 
@@ -17,10 +17,10 @@
 (Vanessa)
 
 Show-and-tell:
-* Existing Exercise View
-* Creating/Editing exercises + submissions
-* Submissions
-* Evaluating Submissions
+* Aufgabe betrachten
+* Erstellen/Bearbeiten von Aufgaben
+* Abgabe erstellen
+* Abgaben bewerten
 
 ## [Module Page and Module List](/THM-ATLAS/vue-frontend/wiki/Module-Page-&-List)
 

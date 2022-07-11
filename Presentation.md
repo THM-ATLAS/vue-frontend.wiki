@@ -76,14 +76,21 @@ Nina
 * Docker,
 * [Portainer](http://atlas.mni.thm.de/portainer/)
 
-## API Dokumetation
+## API Dokumentation
 Sebastian
 
 ## Datenbank
 Fabi
 
 ## Exceptions
-Lucas
+Lucas (~3min)
+* [Exceptions](/https://github.com/THM-ATLAS/spring-backend/tree/development/src/main/kotlin/com/example/atlasbackend/exception)
+* [ApiError](https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/exception/ApiError.kt) Klasse als Struktur für Errors
+* [Exceptions.kt](https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/exception/Exceptions.kt) als Sammlung von Exceptions zur Übersicht und Objektdeklarierung
+* [GlobalExceptionHandler](https://github.com/THM-ATLAS/spring-backend/blob/development/src/main/kotlin/com/example/atlasbackend/exception/GlobalExceptionHandler.kt) als Initialisierung der Exception Klassen, welche aus jeder anderen Klasse aus mit einem simplen "throw" geworfen werden können. Wirft den Timestamp, Errorcode, Errortyp und eine benutzerdefinierte Beschreibung des Fehlers.
+* Simple Erweiterung durch anlegen von neuen Objekten und Copy-Paste im GlobalExceptionHandler
+
+
 
 ## User (Settings)
 Nina

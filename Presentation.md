@@ -56,6 +56,6 @@ Show-and-tell:
 * Axios
 * Themes
 * I18n
-* Github Actions
+* Github Actions, Issues, PRs
 
 # Backend

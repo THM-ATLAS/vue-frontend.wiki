@@ -137,8 +137,8 @@ Sebastian
 * [Controller](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/IconController.kt)
 * [Service](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/IconService.kt)
 * [Repository](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/repository/IconRepository.kt)
-* [exercises](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/ExerciseService.kt)
-* [submissions](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/SubmissionService.kt)
+* * automatisches Erstellen im [ExerciseService](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/ExerciseService.kt)
+* automatisches Erstellen im [SubmissionService](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/SubmissionService.kt)
 
 ## Ratings
 

@@ -50,7 +50,7 @@ Show-and-tell:
 * Tag Management
 
 ## [Technical](/THM-ATLAS/vue-frontend/wiki/Technical)
-(Hendrik)
+(Hendrik, ~5min)
 
 * Vuetify
 * Axios

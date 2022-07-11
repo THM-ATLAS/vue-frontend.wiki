@@ -1,4 +1,5 @@
-# Einleitung (~5min)
+# Einleitung
+(Hendrik? ~5min)
 
 * Das Problem
   * Coronasemester haben das Onlinestudium in den Vordergrund gebracht, es soll auch weiterhin existieren
@@ -14,7 +15,7 @@
 # Frontend
 
 ## [Exercises & Submissions](/THM-ATLAS/vue-frontend/wiki/Exercises)
-(Vanessa)
+(Vanessa, ~5min)
 
 Show-and-tell:
 * Aufgabe betrachten

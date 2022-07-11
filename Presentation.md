@@ -24,7 +24,7 @@ Show-and-tell:
 * Abgaben bewerten
 
 ## [Module Page and Module List](/THM-ATLAS/vue-frontend/wiki/Module-Page-&-List)
-(Hendrik)
+(Hendrik, ~4min)
 
 Show-and-tell:
 * Modulsuche

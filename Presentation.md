@@ -62,19 +62,19 @@ Show-and-tell:
 
 ## Einleitung: Technologien
 Nina
-Kotlin,
-Spring,
-* [Controller](/THM-ATLAS/spring-backend/wiki/RestController)
-* [Repositories](/THM-ATLAS/spring-backend/wiki/Repositories)
-* [Klassen](/THM-ATLAS/spring-backend/wiki/Classes)
-* [Services](/THM-ATLAS/spring-backend/wiki/Services)
-* [Frontend über Spring (Gradle)](/THM-ATLAS/spring-backend/blob/master/build.gradle.kts)
-Postgres (mehr von Fabi im Abschnitt zur Datenbank),
-* warum kein MongoDB
-[Adminer](http://atlas.mni.thm.de/adminer/),
-NGINX,
-Docker,
-[Portainer](http://atlas.mni.thm.de/adminer/)
+* Kotlin,
+* Spring,
+    * [Controller](/THM-ATLAS/spring-backend/wiki/RestController)
+    * [Repositories](/THM-ATLAS/spring-backend/wiki/Repositories)
+    * [Klassen](/THM-ATLAS/spring-backend/wiki/Classes)
+    * [Services](/THM-ATLAS/spring-backend/wiki/Services)
+    * [Frontend über Spring (Gradle)](/THM-ATLAS/spring-backend/blob/master/build.gradle.kts)
+* Postgres (mehr von Fabi im Abschnitt zur Datenbank),
+    * warum kein MongoDB
+* [Adminer](http://atlas.mni.thm.de/adminer/),
+* NGINX,
+* Docker,
+* [Portainer](http://atlas.mni.thm.de/adminer/)
 
 ## API Dokumetation
 Sebastian
@@ -87,27 +87,27 @@ Lucas
 
 ## User (Settings)
 Nina
-[Klasse](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/classes/AtlasUser.kt)
-[Controller](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/UserController.kt)
-[Repository](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/repository/UserRepository.kt)
-[Service](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/UserService.kt)
+* [Klasse](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/classes/AtlasUser.kt)
+* [Controller](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/UserController.kt)
+* [Repository](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/repository/UserRepository.kt)
+* [Service](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/UserService.kt)
 
 ## [Roles](/THM-ATLAS/spring-backend/wiki/Roles)
 Nina
-[Permissions](/THM-ATLAS/spring-backend/wiki/Permissions)
-[Klasse](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/classes/Role.kt)
-[Controller](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/RoleController.kt)
-[Repository](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/repository/RoleRepository.kt)
-[Service](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/RoleService.kt)
+* [Permissions](/THM-ATLAS/spring-backend/wiki/Permissions)
+* [Klasse](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/classes/Role.kt)
+* [Controller](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/RoleController.kt)
+* [Repository](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/repository/RoleRepository.kt)
+* [Service](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/RoleService.kt)
 
 ## Assets
 Fabi
 
 ## Submissions
 Nina
-MC Submission, FreeSubmission, FileSubmission, CodeSubmission
-MC Schema vs MC Abgabe
-Bewertung von Submissions
+* MC Submission, FreeSubmission, FileSubmission, CodeSubmission
+* MC Schema vs MC Abgabe
+* Bewertung von Submissions
 
 ## Exercises
 Lucas
@@ -127,13 +127,13 @@ Sebastian
 
 ## [Security](/THM-ATLAS/spring-backend/wiki/Security)
 Nina
-[Ordner](/THM-ATLAS/spring-backend/tree/master/src/main/kotlin/com/example/atlasbackend/security)
-AtlasAuthFilter, 
-LDAPAuthenticationManager, 
-AtlasAuthentication, 
-UserDetailsService, 
-AtlasUser, 
-Roles, 
-SecurityConfig
+* [Ordner](/THM-ATLAS/spring-backend/tree/master/src/main/kotlin/com/example/atlasbackend/security)
+* AtlasAuthFilter, 
+* LDAPAuthenticationManager, 
+* AtlasAuthentication, 
+* UserDetailsService, 
+* AtlasUser, 
+* Roles, 
+* SecurityConfig
 
 LDAP: Fabi 

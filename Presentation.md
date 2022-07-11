@@ -79,7 +79,7 @@ Nina
 ## API Dokumentation
 Sebastian
 * http://atlas.mni.thm.de/api/docs
-* [Wiki](/THM-ATLAS/spring-backend/wiki/API-Documentation#expand-and-edit)
+* [Wiki](/THM-ATLAS/spring-backend/wiki/API-Documentation)
 
 ## Datenbank
 Fabi

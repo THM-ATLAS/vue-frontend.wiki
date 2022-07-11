@@ -59,3 +59,29 @@ Show-and-tell:
 * Github Actions, Issues, PRs
 
 # Backend
+
+## Einleitung: Technologien
+Nina
+
+## API Dokumetation
+
+## Datenbank
+Fabi
+
+## Exceptions
+Lucas
+
+## User, Roles
+Nina
+
+## Assets
+Fabi
+
+## Submissions
+Lucas
+
+## Permissions
+
+## Security
+Nina
+LDAP: Fabi 

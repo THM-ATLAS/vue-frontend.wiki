@@ -74,7 +74,7 @@ Nina
 * [Adminer](http://atlas.mni.thm.de/adminer/),
 * NGINX,
 * Docker,
-* [Portainer](http://atlas.mni.thm.de/adminer/)
+* [Portainer](http://atlas.mni.thm.de/portainer/)
 
 ## API Dokumetation
 Sebastian

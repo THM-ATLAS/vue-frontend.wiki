@@ -24,6 +24,7 @@ Show-and-tell:
 * Abgaben bewerten
 
 ## [Module Page and Module List](/THM-ATLAS/vue-frontend/wiki/Module-Page-&-List)
+(Hendrik)
 
 Show-and-tell:
 * Modulsuche
@@ -31,6 +32,7 @@ Show-and-tell:
 * Modulmanager (Einschreiben, Modulrechte, Assets, Tags)
 
 ## [Misc](/THM-ATLAS/vue-frontend/wiki/Miscellaneous)
+(Hendrik)
 
 Show-and-tell:
 * Anmelden und Registrieren
@@ -48,6 +50,7 @@ Show-and-tell:
 * Tag Management
 
 ## [Technical](/THM-ATLAS/vue-frontend/wiki/Technical)
+(Hendrik)
 
 * Vuetify
 * Axios

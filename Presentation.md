@@ -1,5 +1,5 @@
 # Einleitung
-(Lucas/Nina? ~5min)
+(Lucas ~5min)
 
 * Das Problem
   * Coronasemester haben das Onlinestudium in den Vordergrund gebracht, es soll auch weiterhin existieren

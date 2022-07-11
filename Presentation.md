@@ -71,7 +71,10 @@ Fabi
 ## Exceptions
 Lucas
 
-## User, Roles
+## User
+Nina
+
+## Roles
 Nina
 
 ## Assets
@@ -79,6 +82,20 @@ Fabi
 
 ## Submissions
 Lucas
+
+## Exercises
+
+## Icons
+
+## Modules
+
+## Notifications
+
+## Ratings
+
+## Settings
+
+## Tags
 
 ## Permissions
 

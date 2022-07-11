@@ -32,7 +32,7 @@ Show-and-tell:
 * Modulmanager (Einschreiben, Modulrechte, Assets, Tags)
 
 ## [Misc](/THM-ATLAS/vue-frontend/wiki/Miscellaneous)
-(Hendrik)
+(Hendrik, ~4min)
 
 Show-and-tell:
 * Anmelden und Registrieren

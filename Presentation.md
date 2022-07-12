@@ -141,7 +141,7 @@ Sebastian
 
 ## Modules
 Lucas
-* [Klasse](https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/classes/Module.kt)
+* [Klasse](https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/classes/AtlasModule.kt)
 * [Controller](https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/ModuleController.kt)
 * [Service](https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/ModuleService.kt)
 * [Repository](https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/repository/ModuleRepository.kt)

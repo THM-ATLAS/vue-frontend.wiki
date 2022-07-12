@@ -1,5 +1,5 @@
 # Einleitung
-(Lucas ~5min)
+(Lucas ~3min)
 
 * Das Problem
   * Coronasemester haben das Onlinestudium in den Vordergrund gebracht, es soll auch weiterhin existieren
@@ -127,6 +127,10 @@ Nina
 
 ## Exercises
 Lucas
+* [Klasse](https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/classes/Exercise.kt)
+* [Controller](https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/ExerciseController.kt)
+* [Service](https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/ExerciseService.kt)
+* [Repository](https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/repository/ExerciseRepository.kt)
 
 ## Icons
 Sebastian
@@ -137,6 +141,10 @@ Sebastian
 
 ## Modules
 Lucas
+* [Klasse](https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/classes/Module.kt)
+* [Controller](https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/ModuleController.kt)
+* [Service](https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/ModuleService.kt)
+* [Repository](https://github.com/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/repository/ModuleRepository.kt)
 
 ## Notifications
 Sebastian

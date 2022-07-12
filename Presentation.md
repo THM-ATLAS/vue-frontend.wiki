@@ -82,7 +82,10 @@ Sebastian
 * [Wiki](/THM-ATLAS/spring-backend/wiki/API-Documentation)
 
 ## Datenbank
-Fabi
+* Warum Postgres
+    * Warum nicht MongoDB
+* Aufbau
+* Anbindung
 
 ## Exceptions
 Lucas (~3min)
@@ -111,6 +114,10 @@ Nina
 
 ## Assets
 Fabi
+* [Klasse](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/classes/Asset.kt)
+* [Controller](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/AssetController.kt)
+* [Repository](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/repository/AssetRepository.kt)
+* [Service](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/AssetService.kt)
 
 ## Submissions
 Nina
@@ -157,4 +164,4 @@ Nina
 * Roles, 
 * SecurityConfig
 
-LDAP: Fabi 
+LDAP: Fabi

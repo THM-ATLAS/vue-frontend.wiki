@@ -134,9 +134,9 @@ Lucas
 ## Notifications
 Sebastian
 * [Klasse](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/classes/Notification.kt)
-* [Controller](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/IconController.kt)
-* [Service](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/IconService.kt)
-* [Repository](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/repository/IconRepository.kt)
+* [Controller](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/controller/NotificationController.kt)
+* [Service](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/NotificationService.kt)
+* [Repository](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/repository/NotificationRepository.kt)
 * automatisches Erstellen im [ExerciseService](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/ExerciseService.kt)
 * automatisches Erstellen im [SubmissionService](/THM-ATLAS/spring-backend/blob/master/src/main/kotlin/com/example/atlasbackend/service/SubmissionService.kt)
 
